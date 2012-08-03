@@ -9,7 +9,7 @@ Allows you to share data across requests as long as the PHP process is running.
 
 ## Installation
 ### Installation with [Pyrus/PEAR2](http://pear2.php.net/) (recommended)
-Assuming you have [installed Pyrus](http://pear.php.net/manual/en/installationpyrus.introduction.php), you can install PEAR2_Net_Transmitter from the pear2.php.net channel with
+Assuming you have [installed Pyrus](http://pear.php.net/manual/en/installationpyrus.introduction.php), you can install PEAR2_Cache_SHM from the pear2.php.net channel with
 
 ```sh
 pyrus install PEAR2_Cache_SHM-alpha
