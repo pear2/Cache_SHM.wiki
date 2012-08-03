@@ -6,6 +6,7 @@ Allows you to share data across requests as long as the PHP process is running.
 * One of
   * APC (>= 3.0.13)
   * WinCache (>= 1.1.0)
+
 ## Installation
 ### Installation with [Pyrus/PEAR2](http://pear2.php.net/) (recommended)
 Assuming you have [installed Pyrus](http://pear.php.net/manual/en/installationpyrus.introduction.php), you can install PEAR2_Net_Transmitter from the pear2.php.net channel with
