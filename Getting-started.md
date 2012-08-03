@@ -4,8 +4,8 @@ Allows you to share data across requests as long as the PHP process is running.
 ## Requirements
 * PHP 5.3.0 or later
 * At least one of the following:
-  * The APC extension (>= 3.0.13)
-  * The WinCache extension (>= 1.1.0)
+  * The [APC](http://php.net/apc) extension (>= 3.0.13)
+  * The [WinCache](http://php.net/wincache) extension (>= 1.1.0)
 
 ## Installation
 ### Installation with [Pyrus/PEAR2](http://pear2.php.net/) (recommended)
