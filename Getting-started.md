@@ -51,7 +51,16 @@ If you want to get the "cutting edge", unpackaged version of PEAR2_Cache_SHM, yo
 ```sh
 git clone git://github.com/pear2/Cache_SHM
 ```
+
 __Note: If you plan to contribute to this project, please use GitHub's "fork" feature instead.__
+
+You can also optionally use [Composer](http://getcomposer.org/) to generate an autoloader. While in the package folder, run:
+
+```sh
+php composer install
+```
+
+That will create a subfolder named "vendor", and in it, "autoload.php" is the generated autoloader, which you can use to load classes from this package.
 
 ## Troubleshooting
 If the package doesn't work, you can download the "phar" file (maybe rename it from ".phar" to ".php"), and run it in your browser or command line.
