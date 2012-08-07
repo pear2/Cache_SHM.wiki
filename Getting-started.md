@@ -8,6 +8,16 @@ Allows you to share data across requests as long as the PHP process is running.
   * The [WinCache](http://php.net/wincache) extension (>= 1.1.0)
 
 ## Installation
+### Direct PHAR usage
+If you download the ".phar" archive, you can just include the archive, and be ready to go, like for example:
+
+```php
+<?php
+//You may want to include a namespace declaration here
+require_once 'PEAR2_Cache_SHM-0.1.0.phar';
+//Use any PEAR2_Cache_SHM class from here on
+```
+
 ### Installation with [Pyrus/PEAR2](http://pear2.php.net/) (recommended)
 Assuming you have [installed Pyrus](http://pear.php.net/manual/en/installationpyrus.introduction.php), you can install PEAR2_Cache_SHM from the pear2.php.net channel with
 
@@ -31,15 +41,6 @@ and only then install PEAR2_Cache_SHM with
 
 ```sh
 pear install pear2/PEAR2_Cache_SHM-alpha
-```
-
-### Direct PHAR usage
-If you download the ".phar" archive, instead of using the PEAR(2) installer, you can just include the archive, and be ready to go, like for example:
-
-```php
-<?php
-require_once 'PEAR2_Cache_SHM-0.1.0.phar';
-//Use any PEAR2_Cache_SHM class
 ```
 
 ### Manual installation
