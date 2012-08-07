@@ -22,13 +22,13 @@ require_once 'PEAR2_Cache_SHM-0.1.0.phar';
 Assuming you have [installed Pyrus](http://pear.php.net/manual/en/installationpyrus.introduction.php), you can install PEAR2_Cache_SHM from the pear2.php.net channel with
 
 ```sh
-pyrus install PEAR2_Cache_SHM-alpha
+php pyrus.phar install PEAR2_Cache_SHM-alpha
 ```
 
 If you've decided to not use the pear2.php.net channel, but instead install directly from the archive distributed at the project page, you can use
 
 ```sh
-pyrus install /path/to/downloaded/archive.tgz
+php pyrus.phar install /path/to/downloaded/archive.tgz
 ```
 ### Installation with [PEAR](http://pear.php.net/)
 Like most PEAR2 packages, PEAR2_Cache_SHM is compatible with the [PEAR installer](http://pear.php.net/manual/en/installation.getting.php). However, you have to first discover the PEAR2 channel with
