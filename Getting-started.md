@@ -14,7 +14,7 @@ If you download the ".phar" archive, you can just include the archive, and be re
 ```php
 <?php
 //You may want to include a namespace declaration here
-require_once 'PEAR2_Cache_SHM-0.1.0.phar';
+require_once 'PEAR2_Cache_SHM-0.1.1.phar';
 //Use any PEAR2_Cache_SHM class from here on
 ```
 
