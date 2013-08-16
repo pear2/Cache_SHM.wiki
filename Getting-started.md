@@ -43,6 +43,16 @@ and only then install PEAR2_Cache_SHM with
 pear install pear2/PEAR2_Cache_SHM-alpha
 ```
 
+### Installation with [Composer](http://getcomposer.org/)
+This package is [available from packagist.org](https://packagist.org/packages/pear2/cache_shm), so all you have to do is add
+```json
+"require": {
+    "pear2/cache_shm": ">=1.0.0b4"
+}
+```
+
+to your project's composer.json file.
+
 ### Manual installation
 This package has no external dependencies (well, not ones written in PHP), so you can just download an archive, and extract the contents of the "src" folder wherever you like. To emulate the PEAR2 installer, you can place the files in a folder that's within your include_path.
 
