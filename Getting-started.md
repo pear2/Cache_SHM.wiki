@@ -3,8 +3,13 @@
 Allows you to share data across requests as long as the PHP process is running.
 ## Requirements
 * PHP 5.3.0 or later
-* At least one of the following:
-  * The [APC](http://php.net/apc) extension (>= 3.0.13)
+* At least one of the following:       "ext-apc": ">=3.1.1",
+
+        "ext-apc": ">=5.0.0",
+
+        "ext-wincache": ">=1.1.0"
+  * The [APC](http://php.net/apc) extension (>= 3.1.1)
+  * The [APCu](http://php.net/apcu) extension (>= 5.0.0)
   * The [WinCache](http://php.net/wincache) extension (>= 1.1.0)
 
 ## Installation
@@ -14,7 +19,7 @@ If you download the ".phar" archive, you can just include the archive, and be re
 ```php
 <?php
 //You may want to include a namespace declaration here
-require_once 'PEAR2_Cache_SHM-0.1.2.phar';
+require_once 'PEAR2_Cache_SHM-0.2.0.phar';
 //Use any PEAR2_Cache_SHM class from here on
 ```
 
@@ -44,20 +49,16 @@ pear install pear2/PEAR2_Cache_SHM-alpha
 ```
 
 ### Installation with [Composer](http://getcomposer.org/)
-This package is [available from packagist.org](https://packagist.org/packages/pear2/cache_shm), so all you have to do is add
-```json
-"require": {
-    "pear2/cache_shm": ">=1.0.0b4"
-}
+This package is [available from packagist.org](https://packagist.org/packages/pear2/cache_shm), so all you have to do is to go to your project's directory (where your composer.json is), and run
+```sh
+composer require pear2/cache_shm:*@alpha
 ```
-
-to your project's composer.json file.
 
 ### Manual installation
 This package has no external dependencies (well, not ones written in PHP), so you can just download an archive, and extract the contents of the "src" folder wherever you like. To emulate the PEAR2 installer, you can place the files in a folder that's within your include_path.
 
 ### Installation from the repository (with [Git](http://git-scm.com/))
-If you want to get the "cutting edge", unpackaged version of PEAR2_Net_RouterOS, you'll need to have Git. Once you have it, create a folder to place the package and its dependencies in, navigate to it from the command line, and execute the following command:
+If you want to get the "cutting edge", unpackaged version of PEAR2_Cache_SHM, you'll need to have Git. Once you have it, create a folder to place the package and its dependencies in, navigate to it from the command line, and execute the following command:
 
 ```sh
 git clone https://github.com/pear2/Cache_SHM.git Cache_SHM.git
