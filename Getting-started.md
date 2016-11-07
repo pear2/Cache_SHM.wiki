@@ -3,11 +3,7 @@
 Allows you to share data across requests as long as the PHP process is running.
 ## Requirements
 * PHP 5.3.0 or later
-* At least one of the following:       "ext-apc": ">=3.1.1",
-
-        "ext-apc": ">=5.0.0",
-
-        "ext-wincache": ">=1.1.0"
+* At least one of the following:
   * The [APC](http://php.net/apc) extension (>= 3.1.1)
   * The [APCu](http://php.net/apcu) extension (>= 5.0.0)
   * The [WinCache](http://php.net/wincache) extension (>= 1.1.0)
