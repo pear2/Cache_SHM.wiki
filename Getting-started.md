@@ -2,7 +2,7 @@
 ## Introduction
 Allows you to share data across requests as long as the PHP process is running.
 ## Requirements
-* PHP 5.3.0 or later
+* PHP 5.3.9 or later
 * At least one of the following:
   * The [APC](http://php.net/apc) extension (>= 3.1.1)
   * The [APCu](http://php.net/apcu) extension (>= 5.0.0)
